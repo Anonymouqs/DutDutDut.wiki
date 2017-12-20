@@ -1,4 +1,4 @@
-#Dut
+# DutDutDut
 
 DutDutDut is an open-source Rudimental Snare Drum music generator plugin for MuseScore. It is currently being developed for Musescore 2 but support for all Musescore versions are going to be created.
 
